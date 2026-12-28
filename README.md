@@ -161,6 +161,4 @@ NumCalc/
 
 <div align="center">
 
-Feito com 💚 em Bauru, SP
-
 </div>
